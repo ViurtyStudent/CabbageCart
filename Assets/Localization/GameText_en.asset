@@ -1,0 +1,121 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: GameText_en
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: 4e6c026c6889d4f12995704bb42b506c, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 7483376365028245530
+  m_TableData:
+  - m_Id: 305127424
+    m_Localized: <b>Save the Cabbage</b>
+    m_Metadata:
+      m_Items: []
+  - m_Id: 317710336
+    m_Localized: Chest empty. <b>[E]</b> Open
+    m_Metadata:
+      m_Items: []
+  - m_Id: 321904640
+    m_Localized: Menu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 321904641
+    m_Localized: Chest empty. <b>[E]</b> Close
+    m_Metadata:
+      m_Items: []
+  - m_Id: 321904642
+    m_Localized: <color=#{1}><b>Cart breaks in {0}</b></color>      Delivered <b>{6}/{7}</b>     
+      Bag {4}/{5}      <color=#BCF48F>Cabbage {2}</color>      <color=#FFCF78>Kits
+      {3}</color>
+    m_Metadata:
+      m_Items: []
+  - m_Id: 321904643
+    m_Localized: Best time   {0:0.0} s
+    m_Metadata:
+      m_Items: []
+  - m_Id: 321904644
+    m_Localized: Defeat! The cart broke.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 321904645
+    m_Localized: <b>[E]</b> Deliver cabbage
+    m_Metadata:
+      m_Items: []
+  - m_Id: 321904646
+    m_Localized: Bag full. Return to the cart
+    m_Metadata:
+      m_Items: []
+  - m_Id: 321904647
+    m_Localized: Victory!   {0:0.0} s    Best   {1:0.0} s
+    m_Metadata:
+      m_Items: []
+  - m_Id: 321904648
+    m_Localized: Quit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 321904649
+    m_Localized: Play again
+    m_Metadata:
+      m_Items:
+      - rid: 7483376365028245530
+  - m_Id: 3419486366457856
+    m_Localized: <b>[E]</b> Take item
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3419483891818496
+    m_Localized: Bring 4 cabbages to the cart before it breaks.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3419437666394112
+    m_Localized: <b>Play</b>
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3584082708520960
+    m_Localized: Bag empty. Find a chest
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3584082725298176
+    m_Localized: <color=#BCF48F><b>Cabbage +1</b></color>
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3584082725298177
+    m_Localized: <color=#FFCF78><b>Repair kit +1</b></color>
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3584082725298178
+    m_Localized: Picked up   {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3584082725298179
+    m_Localized: Cabbage delivered <color=#BCF48F><b>+{0}</b></color>
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3584082725298180
+    m_Localized: Cart durability <color=#FFCF78><b>+{0}</b></color>
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3587360414490624
+    m_Localized: <b>[E]</b> Unload and repair
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 7483376365028245530
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries: 
+        m_SharedEntries:
+        - id: 321904649

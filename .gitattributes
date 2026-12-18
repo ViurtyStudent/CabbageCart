@@ -1,0 +1,56 @@
+# Unity .gitattributes
+* text=auto
+
+# C# & Shaders
+*.cs                    text eol=lf diff=csharp
+*.shader                text eol=lf
+*.cginc                 text eol=lf
+*.hlsl                  text eol=lf
+*.compute               text eol=lf
+
+# Unity JSON & Assembly Definitions
+*.asmdef                text eol=lf
+*.asmref                text eol=lf
+*.inputactions          text eol=lf
+*.json                  text eol=lf
+*.shadergraph           text eol=lf
+*.shadersubgraph        text eol=lf
+
+# Unity Text YAML (note: generic *.asset is intentionally omitted because some .asset files are binary)
+*.unity                 text eol=lf
+*.prefab                text eol=lf
+*.meta                  text eol=lf
+*.mat                   text eol=lf
+*.anim                  text eol=lf
+*.controller            text eol=lf
+*.overrideController    text eol=lf
+*.mixer                 text eol=lf
+*.preset                text eol=lf
+*.physicMaterial        text eol=lf
+*.physicsMaterial2D     text eol=lf
+
+# Docs & CSV
+*.md                    text eol=lf
+*.csv                   text eol=lf
+*.txt                   text eol=lf
+
+# Binary assets (including baked Unity data)
+LightingData.asset      binary
+NavMesh*.asset          binary
+*.png                   binary
+*.jpg                   binary
+*.jpeg                  binary
+*.tga                   binary
+*.psd                   binary
+*.bmp                   binary
+*.ogg                   binary
+*.wav                   binary
+*.mp3                   binary
+*.ttf                   binary
+*.otf                   binary
+*.fbx                   binary
+*.obj                   binary
+*.blend                 binary
+*.zip                   binary
+*.exe                   binary
+*.dll                   binary
